@@ -1,0 +1,22 @@
+# Marigold Table
+> Marigold Table is a café in Your City serving breakfast, coffee, meals and desserts daily from 8 am to 10 pm.
+
+Address: 12 Main Road, Your City 000000
+Phone: +91 00000 00000
+
+## Pages
+- [Café and restaurant](https://www.example.com/): Breakfast, filter coffee, meals and desserts
+- [Full menu with prices](https://www.example.com/menu.html): Full menu with prices in rupees
+- [Breakfast menu](https://www.example.com/breakfast.html): Poha, masala omelette toast and pancakes
+- [Coffee and drinks](https://www.example.com/coffee.html): Filter coffee, cappuccino, cold brew and chai
+- [Lunch and dinner](https://www.example.com/mains.html): Sandwiches, pasta and veg thali
+- [Desserts](https://www.example.com/desserts.html): Cheesecake, brownie and kulfi
+- [Weekly specials](https://www.example.com/specials.html): Weekday offers and weekend dishes
+- [Our story](https://www.example.com/about.html): Who we are and how we cook
+- [Photo gallery](https://www.example.com/gallery.html): A look at our food and space
+- [Book a table](https://www.example.com/reservations.html): Request a table by email or phone
+- [Location, map and hours](https://www.example.com/location.html): Address, directions and opening hours
+- [Private events](https://www.example.com/events.html): Birthdays and small gatherings
+- [How to order filter coffee](https://www.example.com/blog.html): What makes South Indian filter coffee different
+- [Frequently asked questions](https://www.example.com/faq.html): Hours, location, booking and dietary questions
+- [Contact us](https://www.example.com/contact.html): Phone, email and message form
